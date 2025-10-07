@@ -1,0 +1,604 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --WorkSans: "Work Sans", sans-serif;
+  --CrimsonText: "Crimson Text", serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+nav {
+  background-color: #74c69d;
+  padding: 20px 0;
+}
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .menu {
+  display: flex;
+  gap: 40px;
+}
+nav .menu a {
+  text-decoration: none;
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 125%;
+  color: #ffffff;
+  text-transform: capitalize;
+  transition: all 0.3s ease-in-out;
+}
+nav .menu a:hover {
+  color: #ffffffa8;
+}
+nav .hamburger{
+    display: none;
+    cursor: pointer;
+}
+/* hero */
+.hero {
+  background-color: #74c69d;
+  padding: 40px 0;
+}
+.hero .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero .heroInfo span {
+  font-family: var(--WorkSans);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: 5px;
+  color: #ffffff;
+}
+.hero .heroInfo h1 {
+  font-family: var(--CrimsonText);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 125%;
+  color: #ffffff;
+  margin-top: 20px;
+  width: 80%;
+}
+.hero .heroInfo p {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 125%;
+  color: #ffffff;
+  margin: 20px 0 20px 0;
+  width: 70%;
+}
+.hero .heroInfo button {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 125%;
+  color: #000000;
+  padding: 8px 35px;
+  border-radius: 4px;
+  border: none;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.hero .heroInfo button:hover {
+  background-color: #ffffffbd;
+  transform: scale(0.98);
+}
+/* sectionOne */
+.sectionOne {
+  background-color: #fff;
+  padding: 40px 0;
+}
+.sectionOne .container {
+  text-align: center;
+}
+.sectionOne .text {
+  text-align: center;
+}
+.sectionOne .text h5 {
+  font-family: var(--WorkSans);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 125%;
+  color: #74c69d;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+}
+.sectionOne .text h2 {
+  font-family: var(--CrimsonText);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 125%;
+  color: #000000;
+  margin: 20px 0;
+}
+.sectionOne .text p {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 125%;
+  color: #000000;
+  width: 40%;
+  margin: 0 auto;
+}
+.sectionOne .card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+.sectionOne button {
+  margin-top: 40px;
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 125%;
+  color: #ffffff;
+  background-color: #212529;
+  border: none;
+  padding: 8px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.sectionOne button:hover {
+  background-color: #212529ec;
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 10px -2px grey;
+}
+/* sectionTwo */
+.sectionTwo {
+  background-color: #fff;
+  padding: 40px 0;
+}
+.sectionTwo .container {
+  display: grid;
+  justify-content: center;
+  gap: 20px;
+}
+.sectionTwo .card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+.sectionTwo .card:nth-child(2) {
+  flex-direction: row-reverse;
+}
+.sectionTwo .text h2 {
+  font-family: var(--CrimsonText);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 125%;
+  color: #212529;
+  width: 80%;
+}
+.sectionTwo .text p {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 125%;
+  color: #909294;
+  width: 80%;
+  margin: 20px 0;
+}
+.sectionTwo button {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 125%;
+  color: #ffffff;
+  background-color: #212529;
+  border: none;
+  padding: 8px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.sectionTwo button:hover {
+  background-color: #212529ec;
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 10px -2px grey;
+}
+/* sectionThree */
+.sectionThree {
+  background-color: #fff;
+  padding: 40px 0;
+}
+.sectionThree .text {
+  text-align: center;
+}
+.sectionThree .text h5 {
+  font-family: var(--WorkSans);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: 5px;
+  color: #74c69d;
+  text-transform: uppercase;
+}
+.sectionThree .text h2 {
+  font-family: var(--CrimsonText);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 125%;
+  color: #212529;
+  margin: 15px 0;
+}
+.sectionThree .text p {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 125%;
+  color: #000000;
+  width: 40%;
+  margin: 0 auto;
+}
+.sectionThree .card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+.sectionThree .box {
+  padding: 20px 35px;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2), -2px 0 4px rgba(0, 0, 0, 0.1),
+    8px 0 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.sectionThree .box:hover {
+  transform: translateY(-5px);
+}
+.sectionThree .box h4 {
+  font-family: var(--CrimsonText);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 125%;
+  color: #212529;
+  margin: 10px 0;
+}
+.sectionThree .box span {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 125%;
+  color: #515457;
+}
+/* footer */
+footer {
+  background-color: #74c69d;
+  padding: 40px 0;
+}
+footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer .icon {
+  display: flex;
+  gap: 20px;
+}
+footer .icon i {
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+footer .icon i:hover:nth-child(1) {
+  color: #0766ff;
+}
+footer .icon i:hover:nth-child(2) {
+  color: #fe0083;
+}
+footer .icon i:hover:nth-child(3) {
+  color: #249ef0;
+}
+footer .icon i:hover:nth-child(4) {
+  color: #ff0033;
+}
+footer .icon i:hover:nth-child(5) {
+  color: #29d74f;
+}
+footer .icon i:hover:nth-child(6) {
+  color: #ff0033;
+}
+footer h6 {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 125%;
+  color: #ffffff;
+}
+
+/* -----------portfolioSection--------------- */
+.portfolioSection {
+  background-color: #ffffff;
+  padding: 40px 0;
+}
+
+.portfolioSection .container {
+  display: grid;
+  justify-content: center;
+  text-align: center;
+  gap: 40px;
+}
+.portfolioSection .heroInfo {
+  display: grid;
+  gap: 10px;
+}
+.portfolioSection .heroInfo h5 {
+  font-family: var(--WorkSans);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: 5px;
+  color: #74c69d;
+  text-transform: uppercase;
+}
+.portfolioSection .heroInfo h1 {
+  font-family: var(--CrimsonText);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 125%;
+  color: #000000;
+}
+.portfolioSection .heroInfo p {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 125%;
+  color: #000000;
+  width: 35%;
+  margin: 0 auto;
+}
+.portfolioSection .cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+.portfolioSection .cards img {
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  height: 100%;
+  width: 100%;
+}
+.portfolioSection .cards .image {
+  overflow: hidden;
+}
+.portfolioSection .cards img:hover {
+  transform: scale(1.03);
+}
+/* ------------servicesSection----------- */
+.servicesSection {
+  background-color: #fff;
+  padding: 40px 0;
+}
+.servicesSection .container {
+  text-align: center;
+}
+.servicesSection .servicesInfo {
+  display: grid;
+  gap: 10px;
+}
+.servicesSection .servicesInfo h5 {
+  font-family: var(--WorkSans);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: 5px;
+  color: #74c69d;
+  text-transform: uppercase;
+}
+.servicesSection .servicesInfo h1 {
+  font-family: var(--CrimsonText);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 125%;
+  color: #000000;
+}
+.servicesSection .servicesInfo p {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 125%;
+  color: #000000;
+  width: 35%;
+  margin: 0 auto;
+}
+.servicesSection .card {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 5%;
+}
+.servicesSection .box {
+  width: 340px;
+  padding: 20px;
+  display: grid;
+  gap: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2), -2px 0 4px rgba(0, 0, 0, 0.1),
+    8px 0 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  border-radius: 5px;
+}
+.servicesSection .box h5 {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 125%;
+  color: #000000;
+}
+.servicesSection .box .price {
+  display: flex;
+  gap: 10px;
+  margin: 0 auto;
+  align-items: center;
+}
+.servicesSection .box .price h3 {
+  font-family: var(--WorkSans);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 125%;
+  color: #000000;
+}
+.servicesSection .box .price h6 {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 125%;
+  color: #818385;
+}
+.servicesSection .box p {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 125%;
+  color: #818385;
+}
+.servicesSection .content {
+  display: grid;
+  gap: 10px;
+  text-align: left;
+  padding-left: 15px;
+  margin-top: 20px;
+}
+.servicesSection .content h4 {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 125%;
+  color: #212529;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.servicesSection .content h4 i {
+  color: #74c69d;
+}
+.servicesSection .box button {
+  margin-top: 40px;
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 125%;
+  color: #ffffff;
+  background-color: #212529;
+  border: none;
+  padding: 8px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.servicesSection .box button:hover {
+  background-color: #212529ec;
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 10px -2px grey;
+}
+.servicesSection .box:hover {
+  transform: translateY(-5px);
+}
+/* -----------contactSection---------- */
+.contactSection {
+  padding: 40px 0;
+}
+.contactSection .container {
+  text-align: center;
+}
+.contactSection h1 {
+  font-family: var(--CrimsonText);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 125%;
+  color: #000000;
+}
+.contactSection p {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 125%;
+  color: #000000;
+  width: 35%;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+.contactSection .card {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 40px;
+}
+.contactSection form {
+  display: grid;
+  gap: 10px;
+  width: 40%;
+  text-align: left;
+}
+
+.contactSection form label {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 125%;
+  color: #000000;
+}
+.contactSection form input {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 125%;
+  color: #000000;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #000000;
+}
+.contactSection form input:focus {
+  outline: none;
+}
+.contactSection form textarea {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 125%;
+  color: #000000;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #000000;
+}
+.contactSection form button {
+  font-family: var(--WorkSans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 125%;
+  color: #ffffff;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #000000;
+  background-color: #212529;
+  cursor: pointer;
+  transition: all .3s ease-in-out;
+  margin-top: 10px;
+}
+.contactSection form button:hover{
+    background-color: #212529d5;
+}

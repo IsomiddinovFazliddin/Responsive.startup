@@ -1,0 +1,87 @@
+@media (max-width: 480px) {
+  nav .container {
+    display: flex;
+    padding: 0 20px;
+  }
+  nav .menu {
+    display: none;
+  }
+  nav .hamburger{
+    display: block;
+}
+  .hero .container {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    padding: 0 20px;
+    gap: 30px;
+  }
+  .hero img {
+    width: 100%;
+  }
+  .hero .heroInfo h1 {
+    font-size: 28px;
+    margin-top: 10px;
+  }
+  .sectionOne .text h2 {
+    font-size: 24px;
+  }
+  .sectionOne .text p {
+    width: 60%;
+  }
+  .sectionOne .card {
+    display: grid;
+    justify-content: center;
+    gap: 30px;
+  }
+  .sectionOne .card img {
+    width: 100%;
+    height: auto;
+  }
+  .sectionOne .container{
+    text-align: center;
+    padding:  20px;
+  }
+
+
+
+  .sectionTwo .container{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 40px;
+  }
+  
+  .sectionTwo .card {
+    display: flex;
+    flex-wrap: wrap;
+    
+  }
+  .sectionTwo .card img {
+    width: 100%;
+  }
+
+
+  .sectionThree .container{
+    padding: 20px;
+  }
+  .sectionThree .card{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .sectionThree .text p{
+    width: 100%;
+  }
+
+
+  footer .container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+
+  
+}
